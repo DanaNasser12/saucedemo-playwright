@@ -2,6 +2,7 @@ import { test as base } from '@playwright/test';
 const { CheckoutPage } = require('../actions/pages/CheckoutPage.js');
 const { LoginPage } = require('../actions/pages/LoginPage.js');
 
+
 const fs = require("fs");
 const path = require('path');
 
