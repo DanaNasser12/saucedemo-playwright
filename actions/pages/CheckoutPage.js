@@ -15,17 +15,6 @@ class CheckoutPage{
     return this.page.locator(checkoutSelectors.chekoutB);
   }
 
-   get fname(){
-    return this.page.locator(checkoutSelectors.Fname);
-  }
-
-  get lname(){
-    return this.page.locator(checkoutSelectors.Lname);
-  }
-
-  get code(){
-    return this.page.locator(checkoutSelectors.Pcode);
-  }
 
   async checkoutEmpty() {
         await test.step('Click cart button', async () => {
