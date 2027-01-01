@@ -32,10 +32,7 @@ class CheckoutPage{
             await this.cart.click();
         }, { box: true });
         await test.step('click checkout button', async () => {
-            await this.checkoutB.click();
-            await expect(this.fname).not.toBeVisible();
-            await expect(this.lname).not.toBeVisible();
-            await expect(this.code).not.toBeVisible();
+            await expect(this.checkoutB).not.toBeEnabled();
         }, { box: true });
     }
 
