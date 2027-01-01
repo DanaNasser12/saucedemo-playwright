@@ -47,3 +47,4 @@ export class InventoryPage {
     await this.cartLink.click();
   }
 }
+module.exports={ InventoryPage }

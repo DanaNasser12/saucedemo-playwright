@@ -1,3 +1,9 @@
 {
-    "chekoutB":""
+    "chekoutB":"id=checkout",
+    "cartL":".shopping_cart_link",
+    "continueB":"id=continue",
+    "Fname":"id=first-name",
+    "Lname":"id=last-name",
+    "Pcode":"id=postal-code",
+    "finishB":"id=finish"
 }
